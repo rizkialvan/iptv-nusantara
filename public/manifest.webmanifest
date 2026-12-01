@@ -1,0 +1,14 @@
+{
+  "name": "IPTV Nusantara",
+  "short_name": "IPTV",
+  "description": "Player IPTV 10 channel TV nasional Indonesia",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0b0e13",
+  "theme_color": "#0b0e13",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

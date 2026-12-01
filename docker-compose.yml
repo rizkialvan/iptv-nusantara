@@ -1,0 +1,15 @@
+services:
+  iptv:
+    build: .
+    container_name: iptv-nusantara
+    restart: unless-stopped
+    ports:
+      - "8095:8080"
+    volumes:
+      # edit channel di host, cukup restart container (tanpa rebuild)
+      - ./channels.json:/app/channels.json:ro
+    environment:
+      - PORT=8080
+      - TRANSCODE_MAX=2        # batasi sesi ffmpeg bersamaan (2 vCPU)
+      - TRANSCODE_IDLE_MS=600000
+      # - ALLOW_PRIVATE=1   # aktifkan hanya jika proxy ke udpxy/IPTV LAN sendiri

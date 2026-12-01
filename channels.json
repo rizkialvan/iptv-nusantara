@@ -1,0 +1,206 @@
+[
+  {
+    "id": "transtv",
+    "num": 1,
+    "name": "Trans TV",
+    "short": "TRANS",
+    "color": "#ff6a00",
+    "aliases": [
+      "transtv",
+      "trans tv",
+      "trans-tv"
+    ],
+    "sources": [
+      {
+        "label": "cnbcindonesia",
+        "url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8"
+      }
+    ],
+    "transcode": false
+  },
+  {
+    "id": "trans7",
+    "num": 2,
+    "name": "Trans7",
+    "short": "TRANS7",
+    "color": "#0a4fa3",
+    "aliases": [
+      "trans7",
+      "trans 7",
+      "trans-7"
+    ],
+    "sources": [
+      {
+        "label": "cnbcindonesia",
+        "url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8"
+      }
+    ],
+    "transcode": false
+  },
+  {
+    "id": "antv",
+    "num": 3,
+    "name": "ANTV",
+    "short": "ANTV",
+    "color": "#d81f26",
+    "aliases": [
+      "antv",
+      "an tv"
+    ],
+    "sources": [
+      {
+        "label": "astra",
+        "url": "http://103.165.207.108:8000/play/a004/index.m3u8"
+      }
+    ],
+    "transcode": true,
+    "transcodeMode": "encode",
+    "transcodeHeight": 576
+  },
+  {
+    "id": "tvone",
+    "num": 4,
+    "name": "tvOne",
+    "short": "tvOne",
+    "color": "#123a7a",
+    "aliases": [
+      "tvone",
+      "tv one",
+      "tv-one"
+    ],
+    "sources": [
+      {
+        "label": "dens",
+        "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8"
+      }
+    ],
+    "transcode": false
+  },
+  {
+    "id": "metrotv",
+    "num": 5,
+    "name": "Metro TV",
+    "short": "METRO",
+    "color": "#0a3d91",
+    "aliases": [
+      "metro tv",
+      "metrotv",
+      "metro-tv"
+    ],
+    "sources": [
+      {
+        "label": "astra",
+        "url": "http://103.165.207.108:8000/play/a00a/index.m3u8"
+      },
+      {
+        "label": "medcom",
+        "url": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8"
+      }
+    ],
+    "transcode": true,
+    "transcodeMode": "encode",
+    "transcodeHeight": 720
+  },
+  {
+    "id": "rcti",
+    "num": 6,
+    "name": "RCTI",
+    "short": "RCTI",
+    "color": "#e01b22",
+    "aliases": [
+      "rcti"
+    ],
+    "sources": [
+      {
+        "label": "astra",
+        "url": "http://103.165.207.108:8000/play/a00e/index.m3u8"
+      }
+    ],
+    "transcode": true,
+    "transcodeMode": "encode",
+    "transcodeHeight": 720
+  },
+  {
+    "id": "inews",
+    "num": 7,
+    "name": "iNews",
+    "short": "iNews",
+    "color": "#d6001c",
+    "aliases": [
+      "inews",
+      "i-news",
+      "i news"
+    ],
+    "sources": [
+      {
+        "label": "astra",
+        "url": "http://103.165.207.108:8000/play/a00i/index.m3u8"
+      }
+    ],
+    "transcode": true,
+    "transcodeMode": "encode",
+    "transcodeHeight": 576
+  },
+  {
+    "id": "gtv",
+    "num": 8,
+    "name": "GTV",
+    "short": "GTV",
+    "color": "#f5a623",
+    "aliases": [
+      "gtv",
+      "global tv",
+      "globaltv",
+      "global"
+    ],
+    "sources": [
+      {
+        "label": "astra",
+        "url": "http://103.165.207.108:8000/play/a00f/index.m3u8"
+      }
+    ],
+    "transcode": true,
+    "transcodeMode": "encode",
+    "transcodeHeight": 720
+  },
+  {
+    "id": "mnctv",
+    "num": 9,
+    "name": "MNCTV",
+    "short": "MNCTV",
+    "color": "#7a1fa2",
+    "aliases": [
+      "mnctv",
+      "mnc tv",
+      "mnc-tv"
+    ],
+    "sources": [
+      {
+        "label": "astra",
+        "url": "http://103.165.207.108:8000/play/a00g/index.m3u8"
+      }
+    ],
+    "transcode": true,
+    "transcodeMode": "encode",
+    "transcodeHeight": 720
+  },
+  {
+    "id": "indosiar",
+    "num": 10,
+    "name": "Indosiar",
+    "short": "INDO",
+    "color": "#ff5a00",
+    "aliases": [
+      "indosiar"
+    ],
+    "sources": [
+      {
+        "label": "astra",
+        "url": "http://103.165.207.108:8000/play/a00c/index.m3u8"
+      }
+    ],
+    "transcode": true,
+    "transcodeMode": "encode",
+    "transcodeHeight": 576
+  }
+]
